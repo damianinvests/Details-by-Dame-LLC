@@ -278,6 +278,11 @@
     var legal=document.createElement("p");
     legal.className="footer-legal";
     legal.textContent="© 2026 Details by Dame, LLC. All rights reserved. Details by Dame™.";
+    var designCredit=document.createElement("a");
+    designCredit.href="https://auvryn-studios.damianinvests.workers.dev/";
+    designCredit.textContent="Auvryn Studios";
+    designCredit.style.textDecoration="underline";
+    legal.append(" Designed by ",designCredit,".");
     var footerRow=footer.querySelector(".footer-row");
     if(footerRow)footerRow.insertAdjacentElement("afterend",legal);
   });
